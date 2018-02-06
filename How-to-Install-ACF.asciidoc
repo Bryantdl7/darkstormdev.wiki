@@ -1,0 +1,17 @@
+"
+Installing Armoured Combat Framework is pretty simple but has a couple of extra steps on top of your usual installation of an SVN add-on but nothing a little bit of copy-pasting can't handle. Instructions below.
+
+First things first, you need to have TortoiseSVN or similar installed so you can check out the subversion (SVN) repository for ACF. SVN is a popular way for GMod add-on developers to distribute projects they are actively developing so you'll probably use it for other add-ons as well. You can get a copy of TortoiseSVN [url=http://tortoisesvn.net/downloads.html][color=red]Here.[/color][/url]
+
+Next make a folder in your Garry's Mod addons directory [code]C:\Program Files (x86)\steam\SteamApps\common\GarrysMod\garrysmod\addons[/code] called ACF. Once done right-click on your ACF folder and click SVN checkout. A new window will appear with a field where you can paste in the URL [url=https://github.com/nrlulz/ACF/trunk][color=red]https://github.com/nrlulz/ACF/trunk[/color][/url] and then hit OK.
+
+If everything is correct TortoiseSVN will download the ACF files into your ACF directory.
+
+Once complete you need to copy the scripts and particles directories from your ACF directory into your main Garry's Mod directory. If you don't it just won't work. You'll get asked to overwrite a few things, do it, and you're done.
+Particle directory: [code]C:\Program Files (x86)\steam\SteamApps\common\GarrysMod\garrysmod\particles[/code]
+
+This installation method will work for both single-player and server installations. There is no longer a server specific install.
+"
+
+This was taken from https://www.thelanbox.com.au/blog/post/401/how-to-install-acf-for-garry-s-mod/
+
